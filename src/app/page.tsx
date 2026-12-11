@@ -1,17 +1,30 @@
 import ProfileHeader from "@/components/ProfileHeader";
 import LinkCard from "@/components/LinkCard";
+import { SiGithub, SiInstagram, SiNaver } from "react-icons/si";
 
 // 보여 주기용 더미 데이터 — 나중에 실제 내용으로 교체
 const profile = {
-  name: "홍길동",
-  bio: "한 줄 소개가 들어갈 자리입니다",
-  imageSrc: "/profile-placeholder.svg",
+  name: "한 길",
+  bio: "50억 자산가가 목표인 20대\nai에 관심 많아요",
+  imageSrc: "/profile.png",
 };
 
 const links = [
-  { title: "GitHub", url: "https://github.com" },
-  { title: "LinkedIn", url: "https://www.linkedin.com" },
-  { title: "Blog", url: "https://blog.naver.com" },
+  {
+    title: "깃허브",
+    url: "https://github.com/swxio",
+    icon: <SiGithub aria-hidden className="h-5 w-5" />,
+  },
+  {
+    title: "블로그",
+    url: "https://blog.naver.com/o1ne_way",
+    icon: <SiNaver aria-hidden className="h-5 w-5 text-[#03C75A]" />,
+  },
+  {
+    title: "인스타",
+    url: "https://www.instagram.com/sw_xio",
+    icon: <SiInstagram aria-hidden className="h-5 w-5 text-[#E4405F]" />,
+  },
 ];
 
 export default function Home() {
