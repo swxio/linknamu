@@ -29,9 +29,9 @@ const links = [
 
 export default function Home() {
   return (
-    <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-6 py-16">
+    <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-7 pt-20 pb-16 sm:px-8 sm:pt-24">
       <ProfileHeader {...profile} />
-      <ul className="mt-8 flex flex-col gap-4">
+      <ul className="mt-10 flex flex-col gap-4 sm:gap-5">
         {links.map((link) => (
           <li key={link.title}>
             <LinkCard {...link} />

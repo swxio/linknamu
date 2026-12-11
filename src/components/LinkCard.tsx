@@ -12,7 +12,7 @@ export default function LinkCard({ title, url, icon }: LinkCardProps) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex w-full items-center justify-center gap-2 rounded-xl border border-zinc-300 bg-white px-5 py-4 font-medium shadow-sm transition hover:-translate-y-0.5 hover:border-zinc-900 hover:shadow-md active:translate-y-0 dark:border-zinc-700 dark:bg-zinc-900 dark:hover:border-zinc-100"
+      className="flex w-full items-center justify-center gap-2.5 rounded-2xl border border-white/70 bg-white/45 px-6 py-4 text-[15px] font-semibold shadow-[0_6px_24px_-10px_rgb(160_90_55/0.3)] backdrop-blur-xl transition duration-300 ease-out hover:-translate-y-0.5 hover:bg-white/65 hover:shadow-[0_10px_28px_-10px_rgb(160_90_55/0.38)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c98a68] active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
     >
       {icon}
       {title}
